@@ -1,0 +1,28 @@
+.portfolio-intro {
+    font-size: 1.15rem;
+    line-height: 1.75;
+    max-width: 65ch;
+}
+
+.portfolio-card {
+    background-color: #f1f5f9;
+    color: #172033;
+    border-left: 5px solid #164e63;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.portfolio-card h3 {
+    color: #164e63;
+    font-family: Arial, sans-serif;
+    font-size: 1.4rem;
+}
+
+.portfolio-button {
+    background-color: #164e63;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.35rem;
+    padding: 0.55rem 1.1rem;
+}
